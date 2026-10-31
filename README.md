@@ -11,7 +11,7 @@
 
 A production-grade **retail sales intelligence dashboard** built on the Maven Market dataset — a fictional multi-national grocery chain operating across the US, Canada, and Mexico. This project demonstrates a complete analytics workflow from raw CSV ingestion through to boardroom-ready visuals, covering data transformation, data modelling, advanced DAX, and report design.
 
-> **Designed to answer:** *Where are we growing? Where are we losing money? Which customers, products, and stores drive the most value — and how does that compare to last year?*
+Revenue grew 112% to $1.2M, but 92% of that came from new Mexico and Canada stores; like-for-like US growth was 8.4%. Margin held near 60%. Six Deluxe Supermarkets (25% of stores) drive 42% of revenue. Small Grocery stores and ~1% returns are the main leakage. US customers were flat, with growth from higher spend.
 
 ---
 
